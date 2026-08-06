@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Machine Learning Model Weights & Large Artefacts
+*.pth
+*.pt
+*.onnx
+*.tflite
+*.engine
+*.bin
+weights/
+
+# Datasets (Large image files - exclude heavy raw images but keep structure)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/train/*/*
+!data/train/*/.gitkeep
+data/val/*/*
+!data/val/*/.gitkeep
+
+# Environment variables & secrets
+.env
+.env.local
+
+# IDE & OS generated files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
